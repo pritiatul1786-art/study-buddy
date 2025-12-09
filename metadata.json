@@ -1,0 +1,7 @@
+{
+  "name": "StudyBuddy - Class 9 & Foundation",
+  "description": "Comprehensive Class 9 NCERT and Pearson Foundation learning app with AI tutor.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
